@@ -1,90 +1,148 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Política de Privacidad · Allergens</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #f3faf7;
-      color: #0f172a;
-      line-height: 1.6;
-      padding: 24px 16px 48px;
-    }
-    .card {
-      max-width: 720px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid #d1fae5;
-      border-radius: 20px;
-      padding: 28px 24px;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
-    }
-    .badge {
-      display: inline-block;
-      background: #d1fae5;
-      color: #047857;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    h1 { margin: 4px 0 8px; font-size: 24px; }
-    h2 { margin: 22px 0 8px; font-size: 17px; color: #047857; }
-    p, li { font-size: 14px; color: #334155; }
-    .warn {
-      background: #fef3c7;
-      border: 1px solid #f59e0b;
-      color: #92400e;
-      padding: 12px 14px;
-      border-radius: 12px;
-      font-size: 13px;
-      margin: 16px 0;
-    }
-    nav { margin-bottom: 16px; font-size: 13px; }
-    nav a { color: #059669; font-weight: 600; text-decoration: none; margin-right: 16px; }
-    @media (prefers-color-scheme: dark) {
-      body { background: #07130f; color: #f8fafc; }
-      .card { background: #0d1f18; border-color: #164e3f; }
-      h2 { color: #6ee7b7; }
-      p, li { color: #cbd5e1; }
-      nav a { color: #6ee7b7; }
-      .warn { background: #451a03; border-color: #b45309; color: #fde68a; }
-    }
-  </style>
+  <title>Privacy Policy · Allergens</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./i18n.js"></script>
 </head>
 <body>
   <main class="card">
-    <nav>
-      <a href="./privacy.html">Política de Privacidad</a>
-      <a href="./delete-account.html">Eliminación de cuenta</a>
-    </nav>
-
-    <span class="badge">Allergens · Salud y Privacidad</span>
-    <h1>Política de Privacidad y Aviso Sanitario</h1>
-    <p>Última actualización: diciembre de 2026</p>
-
-    <div class="warn">
-      <strong>Aviso importante:</strong> Allergens es una herramienta informativa de apoyo. No es un dispositivo médico ni sustituye el diagnóstico o consejo profesional. Ante alergias graves o anafilaxia, confirma siempre la lista de ingredientes directamente en el envase físico del producto.
+    <div class="topbar">
+      <nav>
+        <a data-nav="privacy" aria-current="page" href="./privacy.html">Privacy Policy</a>
+        <a data-nav="delete" href="./delete-account.html">Account Deletion</a>
+      </nav>
+      <div class="lang-bar" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="es">ES</button>
+        <button type="button" class="lang-btn" data-set-lang="ca">CA</button>
+        <button type="button" class="lang-btn" data-set-lang="fr">FR</button>
+        <button type="button" class="lang-btn" data-set-lang="de">DE</button>
+        <button type="button" class="lang-btn" data-set-lang="it">IT</button>
+      </div>
     </div>
 
-    <h2>1. Datos que tratamos</h2>
-    <ul>
-      <li><strong>Cuenta:</strong> identificador, nombre y correo electrónico cuando inicias sesión con Google o Apple. Puedes usar el escáner público sin iniciar sesión.</li>
-      <li><strong>Perfiles familiares:</strong> nombres o alias, avatares, alergias, intolerancias y notas de medicación de emergencia que introduces voluntariamente para evaluar productos.</li>
-      <li><strong>Cámara y galería:</strong> las fotos de códigos de barras y etiquetas se usan únicamente para leer ingredientes mediante OCR/escáner y, cuando envías un producto o reporte, mejorar la ficha del catálogo.</li>
-      <li><strong>Historial y avisos:</strong> códigos EAN consultados para mostrarte últimos vistos y avisos de cambios de receta o retiradas AESAN.</li>
-    </ul>
+    <section data-lang="en" data-title="Privacy Policy · Allergens">
+      <span class="badge">Allergens · Health &amp; Privacy</span>
+      <h1>Privacy Policy &amp; Health Notice</h1>
+      <p>Last updated: December 2026</p>
+      <div class="warn">
+        <strong>Important notice:</strong> Allergens is an informational support tool. It is not a medical device and does not replace professional diagnosis or medical advice. For severe allergies or anaphylaxis, always confirm the ingredient list directly on the physical product package.
+      </div>
+      <h2>1. Data we process</h2>
+      <ul>
+        <li><strong>Account:</strong> user ID, name, and email address when signing in with Google or Apple. You can also use the public scanner as a guest without signing in.</li>
+        <li><strong>Family profiles:</strong> names or aliases, avatars, allergies, intolerances, and emergency medication notes that you voluntarily enter to evaluate products.</li>
+        <li><strong>Camera &amp; gallery:</strong> barcode and label photos are used solely to read ingredients via OCR/scanner and, when you submit a new product or report, improve the catalog entry.</li>
+        <li><strong>History &amp; alerts:</strong> scanned EAN barcodes used to show recently checked products and alerts for recipe changes or AESAN recalls.</li>
+      </ul>
+      <h2>2. Sharing between accounts</h2>
+      <p>We never sell your data or share it with advertisers or insurers. We only share family profiles when you explicitly generate a QR code, link, or invite code, choosing either read-only or co-editing permissions.</p>
+      <h2>3. Retention &amp; data deletion</h2>
+      <p>We keep your data while your account remains active. You can permanently delete your account and all associated profiles at any time inside the app (<strong>Settings &gt; Your account &gt; Delete account &amp; data</strong>) or follow the steps at <a href="./delete-account.html" data-keep-lang="1">Account Deletion</a>.</p>
+    </section>
 
-    <h2>2. Compartición entre cuentas</h2>
-    <p>Nunca vendemos ni compartimos tus datos con anunciantes ni aseguradoras. Solo compartimos los perfiles familiares cuando tú generas explícitamente un QR, enlace o código, eligiendo permiso de solo lectura o de co-edición.</p>
+    <section data-lang="es" data-title="Política de Privacidad · Allergens">
+      <span class="badge">Allergens · Salud y Privacidad</span>
+      <h1>Política de Privacidad y Aviso Sanitario</h1>
+      <p>Última actualización: diciembre de 2026</p>
+      <div class="warn">
+        <strong>Aviso importante:</strong> Allergens es una herramienta informativa de apoyo. No es un dispositivo médico ni sustituye el diagnóstico o consejo profesional. Ante alergias graves o anafilaxia, confirma siempre la lista de ingredientes directamente en el envase físico del producto.
+      </div>
+      <h2>1. Datos que tratamos</h2>
+      <ul>
+        <li><strong>Cuenta:</strong> identificador, nombre y correo electrónico cuando inicias sesión con Google o Apple. Puedes usar el escáner público sin iniciar sesión.</li>
+        <li><strong>Perfiles familiares:</strong> nombres o alias, avatares, alergias, intolerancias y notas de medicación de emergencia que introduces voluntariamente para evaluar productos.</li>
+        <li><strong>Cámara y galería:</strong> las fotos de códigos de barras y etiquetas se usan únicamente para leer ingredientes mediante OCR/escáner y, cuando envías un producto o reporte, mejorar la ficha del catálogo.</li>
+        <li><strong>Historial y avisos:</strong> códigos EAN consultados para mostrarte últimos vistos y avisos de cambios de receta o retiradas AESAN.</li>
+      </ul>
+      <h2>2. Compartición entre cuentas</h2>
+      <p>Nunca vendemos ni compartimos tus datos con anunciantes ni aseguradoras. Solo compartimos los perfiles familiares cuando tú generas explícitamente un QR, enlace o código, eligiendo permiso de solo lectura o de co-edición.</p>
+      <h2>3. Conservación y eliminación de datos</h2>
+      <p>Conservamos tus datos mientras mantengas tu cuenta activa. Puedes eliminar definitivamente tu cuenta y todos tus perfiles asociados en cualquier momento desde la app (<strong>Ajustes &gt; Tu cuenta &gt; Eliminar cuenta y datos</strong>) o siguiendo las instrucciones en <a href="./delete-account.html" data-keep-lang="1">Eliminación de cuenta</a>.</p>
+    </section>
 
-    <h2>3. Conservación y eliminación de datos</h2>
-    <p>Conservamos tus datos mientras mantengas tu cuenta activa. Puedes eliminar definitivamente tu cuenta y todos tus perfiles asociados en cualquier momento desde la app (<strong>Ajustes &gt; Tu cuenta &gt; Eliminar cuenta y datos</strong>) o siguiendo las instrucciones en <a href="./delete-account.html">Eliminación de cuenta</a>.</p>
+    <section data-lang="ca" data-title="Política de Privacitat · Allergens">
+      <span class="badge">Allergens · Salut i Privacitat</span>
+      <h1>Política de Privacitat i Avís Sanitari</h1>
+      <p>Darrera actualització: desembre de 2026</p>
+      <div class="warn">
+        <strong>Avís important:</strong> Allergens és una eina informativa de suport. No és un dispositiu mèdic ni substitueix el diagnòstic o consell professional. En cas d'al·lèrgies greus o anafilaxi, confirma sempre la llista d'ingredients directament a l'envàs físic del producte.
+      </div>
+      <h2>1. Dades que tractem</h2>
+      <ul>
+        <li><strong>Compte:</strong> identificador, nom i correu electrònic quan inicies sessió amb Google o Apple. Pots utilitzar l'escàner públic sense iniciar sessió.</li>
+        <li><strong>Perfils familiars:</strong> noms o àlies, avatars, al·lèrgies, intoleràncies i notes de medicació d'emergència que afegeixes voluntàriament per avaluar productes.</li>
+        <li><strong>Càmera i galeria:</strong> les fotos de codis de barres i etiquetes s'utilitzen únicament per llegir ingredients mitjançant OCR/escàner i, quan envies un producte o informe, millorar la fitxa del catàleg.</li>
+        <li><strong>Historial i avisos:</strong> codis EAN consultats per mostrar-te els últims vistos i avisos de canvis de recepta o retirades AESAN.</li>
+      </ul>
+      <h2>2. Compartició entre comptes</h2>
+      <p>Mai venem ni compartim les teves dades amb anunciants ni asseguradores. Només compartim els perfils familiars quan generes explícitament un QR, enllaç o codi, escollint permís de només lectura o de coedició.</p>
+      <h2>3. Conservació i eliminació de dades</h2>
+      <p>Conservem les dades mentre mantinguis el compte actiu. Pots esborrar definitivament el compte i tots els perfils associats en qualsevol moment des de l'app (<strong>Ajustos &gt; El teu compte &gt; Elimina el compte</strong>) o seguint les instruccions a <a href="./delete-account.html" data-keep-lang="1">Eliminació del compte</a>.</p>
+    </section>
+
+    <section data-lang="fr" data-title="Politique de confidentialité · Allergens">
+      <span class="badge">Allergens · Santé et Confidentialité</span>
+      <h1>Politique de confidentialité et avis sanitaire</h1>
+      <p>Dernière mise à jour : décembre 2026</p>
+      <div class="warn">
+        <strong>Avertissement important :</strong> Allergens est un outil d'information d'aide à la lecture. Il ne s'agit pas d'un dispositif médical et il ne remplace pas un avis ou diagnostic professionnel. En cas d'allergie grave ou d'anaphylaxie, vérifiez toujours la liste des ingrédients sur l'emballage physique du produit.
+      </div>
+      <h2>1. Données traitées</h2>
+      <ul>
+        <li><strong>Compte :</strong> identifiant, nom et adresse e-mail lors de la connexion avec Google ou Apple. Vous pouvez également utiliser le scanner public sans compte.</li>
+        <li><strong>Profils familiaux :</strong> prénoms ou alias, avatars, allergies, intolérances et notes d'urgence saisis volontairement pour évaluer les produits.</li>
+        <li><strong>Appareil photo et galerie :</strong> les photos de codes-barres et d'étiquettes servent uniquement à la lecture OCR/scan et à l'amélioration des fiches lorsque vous soumettez un produit ou un signalement.</li>
+        <li><strong>Historique et alertes :</strong> codes EAN consultés pour afficher vos derniers scans et alertes de changement de recette ou rappels AESAN.</li>
+      </ul>
+      <h2>2. Partage entre comptes</h2>
+      <p>Nous ne vendons ni ne partageons jamais vos données avec des tiers publicitaires ou assureurs. Les profils familiaux ne sont partagés que lorsque vous créez explicitement un QR code, lien ou code d'invitation en choisissant lecture seule ou co-édition.</p>
+      <h2>3. Conservation et suppression</h2>
+      <p>Vos données sont conservées tant que votre compte reste actif. Vous pouvez supprimer définitivement votre compte et vos profils à tout moment dans l'application (<strong>Réglages &gt; Votre compte &gt; Supprimer mon compte</strong>) ou sur <a href="./delete-account.html" data-keep-lang="1">Suppression du compte</a>.</p>
+    </section>
+
+    <section data-lang="de" data-title="Datenschutzerklärung · Allergens">
+      <span class="badge">Allergens · Gesundheit &amp; Datenschutz</span>
+      <h1>Datenschutzerklärung &amp; Gesundheitshinweis</h1>
+      <p>Letzte Aktualisierung: Dezember 2026</p>
+      <div class="warn">
+        <strong>Wichtiger Hinweis:</strong> Allergens ist ein informatives Hilfsmittel. Es ist kein Medizinprodukt und ersetzt keine ärztliche Diagnose oder Beratung. Prüfe bei schweren Allergien oder Anaphylaxie die Zutatenliste immer direkt auf der physischen Produktverpackung.
+      </div>
+      <h2>1. Welche Daten wir verarbeiten</h2>
+      <ul>
+        <li><strong>Konto:</strong> Kennung, Name und E-Mail-Adresse bei der Anmeldung über Google oder Apple. Der öffentliche Scanner ist auch ohne Anmeldung nutzbar.</li>
+        <li><strong>Familienprofile:</strong> freiwillig eingegebene Namen/Aliasse, Avatare, Allergien, Unverträglichkeiten und Notfallhinweise zur Produktprüfung.</li>
+        <li><strong>Kamera &amp; Galerie:</strong> Fotos von Barcodes und Etiketten werden ausschließlich für die OCR-/Barcode-Erkennung sowie bei gemeldeten Produkten zur Katalogverbesserung genutzt.</li>
+        <li><strong>Verlauf &amp; Warnungen:</strong> gescannte EAN-Codes zur Anzeige zuletzt geprüfter Produkte und Hinweise zu Rezeptänderungen oder Produktrückrufen.</li>
+      </ul>
+      <h2>2. Teilen zwischen Konten</h2>
+      <p>Wir verkaufen keine Daten und geben sie niemals an Werbetreibende oder Versicherer weiter. Familienprofile werden nur geteilt, wenn du ausdrücklich einen QR-Code, Link oder Einladungscode mit Lese- oder Bearbeitungsrechten erstellst.</p>
+      <h2>3. Speicherung &amp; Kontolöschung</h2>
+      <p>Daten bleiben gespeichert, solange dein Konto aktiv ist. Du kannst dein Konto und alle Profile jederzeit direkt in der App löschen (<strong>Optionen &gt; Dein Konto &gt; Konto löschen</strong>) oder den Schritten unter <a href="./delete-account.html" data-keep-lang="1">Konto löschen</a> folgen.</p>
+    </section>
+
+    <section data-lang="it" data-title="Informativa sulla privacy · Allergens">
+      <span class="badge">Allergens · Salute e Privacy</span>
+      <h1>Informativa sulla privacy e avviso sanitario</h1>
+      <p>Ultimo aggiornamento: dicembre 2026</p>
+      <div class="warn">
+        <strong>Avviso importante:</strong> Allergens è uno strumento informativo di supporto. Non è un dispositivo medico e non sostituisce diagnosi o pareri medici professionali. In caso di allergie gravi o anafilassi, verifica sempre gli ingredienti direttamente sulla confezione fisica del prodotto.
+      </div>
+      <h2>1. Dati trattati</h2>
+      <ul>
+        <li><strong>Account:</strong> ID, nome ed e-mail quando accedi con Google o Apple. Puoi comunque usare lo scanner pubblico come ospite.</li>
+        <li><strong>Profili familiari:</strong> nomi o alias, avatar, allergie, intolleranze e note di emergenza inseriti volontariamente per valutare i prodotti.</li>
+        <li><strong>Fotocamera e galleria:</strong> le foto di codici a barre ed etichette servono solo per leggere gli ingredienti tramite OCR/scanner e migliorare le schede quando invii una segnalazione.</li>
+        <li><strong>Cronologia e avvisi:</strong> codici EAN scansionati per mostrare i prodotti recenti e gli avvisi di cambio ricetta o richiami alimentari.</li>
+      </ul>
+      <h2>2. Condivisione tra account</h2>
+      <p>Non vendiamo né cediamo mai i tuoi dati a inserzionisti o assicurazioni. I profili vengono condivisi solo quando generi esplicitamente un QR, link o codice scegliendo sola lettura o modifica condivisa.</p>
+      <h2>3. Conservazione ed eliminazione</h2>
+      <p>Conserviamo i dati finché il tuo account è attivo. Puoi eliminare definitivamente account e profili in qualsiasi momento dall'app (<strong>Impostazioni &gt; Il tuo account &gt; Elimina account</strong>) oppure seguendo le istruzioni su <a href="./delete-account.html" data-keep-lang="1">Eliminazione account</a>.</p>
+    </section>
   </main>
 </body>
 </html>
