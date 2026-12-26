@@ -1,73 +1,88 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Información legal · Allergens</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #f3faf7;
-      color: #0f172a;
-      line-height: 1.6;
-      padding: 24px 16px 48px;
-    }
-    .card {
-      max-width: 720px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid #d1fae5;
-      border-radius: 20px;
-      padding: 28px 24px;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
-    }
-    .badge {
-      display: inline-block;
-      background: #d1fae5;
-      color: #047857;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    h1 { margin: 4px 0 10px; font-size: 24px; }
-    p { font-size: 14px; color: #334155; }
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-top: 20px;
-    }
-    .links a {
-      display: block;
-      padding: 14px 16px;
-      border-radius: 14px;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      color: #047857;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    @media (prefers-color-scheme: dark) {
-      body { background: #07130f; color: #f8fafc; }
-      .card { background: #0d1f18; border-color: #164e3f; }
-      p { color: #cbd5e1; }
-      .links a { background: #102a21; border-color: #1b4d3e; color: #6ee7b7; }
-    }
-  </style>
+  <title>Legal Information · Allergens</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./i18n.js"></script>
 </head>
 <body>
   <main class="card">
-    <span class="badge">Allergens · Centro legal</span>
-    <h1>Documentación legal de Allergens</h1>
-    <p>Consulta la política de privacidad, el aviso sanitario y las instrucciones de eliminación de cuenta y datos personales.</p>
-    <div class="links">
-      <a href="./privacy.html">Política de Privacidad y Aviso Sanitario →</a>
-      <a href="./delete-account.html">Eliminación de cuenta y datos →</a>
+    <div class="topbar">
+      <nav>
+        <a data-nav="privacy" href="./privacy.html">Privacy Policy</a>
+        <a data-nav="delete" href="./delete-account.html">Account Deletion</a>
+      </nav>
+      <div class="lang-bar" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="es">ES</button>
+        <button type="button" class="lang-btn" data-set-lang="ca">CA</button>
+        <button type="button" class="lang-btn" data-set-lang="fr">FR</button>
+        <button type="button" class="lang-btn" data-set-lang="de">DE</button>
+        <button type="button" class="lang-btn" data-set-lang="it">IT</button>
+      </div>
     </div>
+
+    <section data-lang="en" data-title="Legal Information · Allergens">
+      <span class="badge">Allergens · Legal Center</span>
+      <h1>Allergens Legal Documentation</h1>
+      <p>Read our Privacy Policy, health disclaimer, and instructions to delete your account and personal data.</p>
+      <div class="links">
+        <a href="./privacy.html" data-keep-lang="1">Privacy Policy &amp; Health Notice →</a>
+        <a href="./delete-account.html" data-keep-lang="1">Account &amp; Data Deletion →</a>
+      </div>
+    </section>
+
+    <section data-lang="es" data-title="Información legal · Allergens">
+      <span class="badge">Allergens · Centro legal</span>
+      <h1>Documentación legal de Allergens</h1>
+      <p>Consulta la política de privacidad, el aviso sanitario y las instrucciones de eliminación de cuenta y datos personales.</p>
+      <div class="links">
+        <a href="./privacy.html" data-keep-lang="1">Política de Privacidad y Aviso Sanitario →</a>
+        <a href="./delete-account.html" data-keep-lang="1">Eliminación de cuenta y datos →</a>
+      </div>
+    </section>
+
+    <section data-lang="ca" data-title="Informació legal · Allergens">
+      <span class="badge">Allergens · Centre legal</span>
+      <h1>Documentació legal d'Allergens</h1>
+      <p>Consulta la política de privacitat, l'avís sanitari i les instruccions per eliminar el compte i les dades personals.</p>
+      <div class="links">
+        <a href="./privacy.html" data-keep-lang="1">Política de Privacitat i Avís Sanitari →</a>
+        <a href="./delete-account.html" data-keep-lang="1">Eliminació del compte i dades →</a>
+      </div>
+    </section>
+
+    <section data-lang="fr" data-title="Informations légales · Allergens">
+      <span class="badge">Allergens · Centre légal</span>
+      <h1>Documentation légale d'Allergens</h1>
+      <p>Consultez la politique de confidentialité, l'avertissement sanitaire et la procédure de suppression du compte.</p>
+      <div class="links">
+        <a href="./privacy.html" data-keep-lang="1">Politique de confidentialité et avis sanitaire →</a>
+        <a href="./delete-account.html" data-keep-lang="1">Suppression du compte et des données →</a>
+      </div>
+    </section>
+
+    <section data-lang="de" data-title="Rechtliche Hinweise · Allergens">
+      <span class="badge">Allergens · Rechtliches</span>
+      <h1>Rechtliche Informationen zu Allergens</h1>
+      <p>Lies unsere Datenschutzerklärung, den Gesundheitshinweis sowie die Anleitung zum Löschen deines Kontos.</p>
+      <div class="links">
+        <a href="./privacy.html" data-keep-lang="1">Datenschutzerklärung &amp; Gesundheitshinweis →</a>
+        <a href="./delete-account.html" data-keep-lang="1">Konto- und Datenlöschung →</a>
+      </div>
+    </section>
+
+    <section data-lang="it" data-title="Informazioni legali · Allergens">
+      <span class="badge">Allergens · Area legale</span>
+      <h1>Documentazione legale di Allergens</h1>
+      <p>Consulta l'informativa sulla privacy, l'avviso sanitario e le istruzioni per eliminare account e dati personali.</p>
+      <div class="links">
+        <a href="./privacy.html" data-keep-lang="1">Informativa sulla privacy e avviso sanitario →</a>
+        <a href="./delete-account.html" data-keep-lang="1">Eliminazione dell'account e dei dati →</a>
+      </div>
+    </section>
   </main>
 </body>
 </html>
