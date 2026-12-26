@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Eliminación de cuenta · Allergens</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f3faf7;
+      color: #0f172a;
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+    }
+    .card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #d1fae5;
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      background: #d1fae5;
+      color: #047857;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 24px; }
+    h2 { margin: 22px 0 8px; font-size: 17px; color: #047857; }
+    p, li { font-size: 14px; color: #334155; }
+    nav { margin-bottom: 16px; font-size: 13px; }
+    nav a { color: #059669; font-weight: 600; text-decoration: none; margin-right: 16px; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #07130f; color: #f8fafc; }
+      .card { background: #0d1f18; border-color: #164e3f; }
+      h2 { color: #6ee7b7; }
+      p, li { color: #cbd5e1; }
+      nav a { color: #6ee7b7; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <nav>
+      <a href="./privacy.html">Política de Privacidad</a>
+      <a href="./delete-account.html">Eliminación de cuenta</a>
+    </nav>
+
+    <span class="badge">Allergens · Solicitud de borrado</span>
+    <h1>Eliminación de cuenta y datos</h1>
+    <p>En <strong>Allergens</strong> puedes eliminar por completo tu cuenta, tu familia, perfiles de alérgenos, historial de escaneos y enlaces compartidos.</p>
+
+    <h2>Opción 1: Eliminación instantánea desde la app</h2>
+    <ol>
+      <li>Abre <strong>Allergens</strong> en tu teléfono e inicia sesión si no lo estás.</li>
+      <li>Entra en la pestaña <strong>Ajustes</strong>.</li>
+      <li>En la tarjeta <strong>Tu cuenta</strong>, pulsa <strong>Eliminar cuenta y datos</strong> y confirma la acción.</li>
+    </ol>
+
+    <h2>Opción 2: Si ya desinstalaste la app</h2>
+    <p>Si no tienes acceso a la aplicación en este momento, reinstala brevemente la app o escríbenos indicando el correo electrónico asociado a tu cuenta de Google o Apple desde la dirección de soporte publicada en la ficha de Google Play / App Store. Procesaremos el borrado completo en un máximo de 7 días hábiles.</p>
+
+    <h2>Qué datos se eliminan</h2>
+    <ul>
+      <li>Cuenta de autenticación (Google/Apple en Supabase Auth).</li>
+      <li>Familia, miembros, alergias, intolerancias y notas médicas asociadas.</li>
+      <li>Historial de escaneos, alertas familiares, invitaciones QR y colaboraciones activas.</li>
+    </ul>
+  </main>
+</body>
+</html>
