@@ -1,79 +1,148 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Eliminación de cuenta · Allergens</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #f3faf7;
-      color: #0f172a;
-      line-height: 1.6;
-      padding: 24px 16px 48px;
-    }
-    .card {
-      max-width: 720px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid #d1fae5;
-      border-radius: 20px;
-      padding: 28px 24px;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
-    }
-    .badge {
-      display: inline-block;
-      background: #d1fae5;
-      color: #047857;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    h1 { margin: 4px 0 8px; font-size: 24px; }
-    h2 { margin: 22px 0 8px; font-size: 17px; color: #047857; }
-    p, li { font-size: 14px; color: #334155; }
-    nav { margin-bottom: 16px; font-size: 13px; }
-    nav a { color: #059669; font-weight: 600; text-decoration: none; margin-right: 16px; }
-    @media (prefers-color-scheme: dark) {
-      body { background: #07130f; color: #f8fafc; }
-      .card { background: #0d1f18; border-color: #164e3f; }
-      h2 { color: #6ee7b7; }
-      p, li { color: #cbd5e1; }
-      nav a { color: #6ee7b7; }
-    }
-  </style>
+  <title>Account Deletion · Allergens</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./i18n.js"></script>
 </head>
 <body>
   <main class="card">
-    <nav>
-      <a href="./privacy.html">Política de Privacidad</a>
-      <a href="./delete-account.html">Eliminación de cuenta</a>
-    </nav>
+    <div class="topbar">
+      <nav>
+        <a data-nav="privacy" href="./privacy.html">Privacy Policy</a>
+        <a data-nav="delete" aria-current="page" href="./delete-account.html">Account Deletion</a>
+      </nav>
+      <div class="lang-bar" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="es">ES</button>
+        <button type="button" class="lang-btn" data-set-lang="ca">CA</button>
+        <button type="button" class="lang-btn" data-set-lang="fr">FR</button>
+        <button type="button" class="lang-btn" data-set-lang="de">DE</button>
+        <button type="button" class="lang-btn" data-set-lang="it">IT</button>
+      </div>
+    </div>
 
-    <span class="badge">Allergens · Solicitud de borrado</span>
-    <h1>Eliminación de cuenta y datos</h1>
-    <p>En <strong>Allergens</strong> puedes eliminar por completo tu cuenta, tu familia, perfiles de alérgenos, historial de escaneos y enlaces compartidos.</p>
+    <section data-lang="en" data-title="Account Deletion · Allergens">
+      <span class="badge">Allergens · Deletion Request</span>
+      <h1>Account &amp; Data Deletion</h1>
+      <p>In <strong>Allergens</strong> you can permanently delete your account, household, allergen profiles, scan history, and shared links.</p>
+      <h2>Option 1: Instant in-app deletion</h2>
+      <ol>
+        <li>Open <strong>Allergens</strong> on your phone and sign in if not already signed in.</li>
+        <li>Go to the <strong>Settings</strong> tab.</li>
+        <li>In the <strong>Your account</strong> card, tap <strong>Delete account &amp; data</strong> and confirm.</li>
+      </ol>
+      <h2>Option 2: If you already uninstalled the app</h2>
+      <p>If you cannot access the app, reinstall it briefly to use Option 1 or email us from your Google/Apple account address via the support email listed on Google Play / App Store. Full removal is completed within 7 business days.</p>
+      <h2>What data is deleted</h2>
+      <ul>
+        <li>Authentication account (Google/Apple in Supabase Auth).</li>
+        <li>Household, members, allergies, intolerances, and medical notes.</li>
+        <li>Scan history, family alerts, QR invites, and active collaborations.</li>
+      </ul>
+    </section>
 
-    <h2>Opción 1: Eliminación instantánea desde la app</h2>
-    <ol>
-      <li>Abre <strong>Allergens</strong> en tu teléfono e inicia sesión si no lo estás.</li>
-      <li>Entra en la pestaña <strong>Ajustes</strong>.</li>
-      <li>En la tarjeta <strong>Tu cuenta</strong>, pulsa <strong>Eliminar cuenta y datos</strong> y confirma la acción.</li>
-    </ol>
+    <section data-lang="es" data-title="Eliminación de cuenta · Allergens">
+      <span class="badge">Allergens · Solicitud de borrado</span>
+      <h1>Eliminación de cuenta y datos</h1>
+      <p>En <strong>Allergens</strong> puedes eliminar por completo tu cuenta, tu familia, perfiles de alérgenos, historial de escaneos y enlaces compartidos.</p>
+      <h2>Opción 1: Eliminación instantánea desde la app</h2>
+      <ol>
+        <li>Abre <strong>Allergens</strong> en tu teléfono e inicia sesión si no lo estás.</li>
+        <li>Entra en la pestaña <strong>Ajustes</strong>.</li>
+        <li>En la tarjeta <strong>Tu cuenta</strong>, pulsa <strong>Eliminar cuenta y datos</strong> y confirma la acción.</li>
+      </ol>
+      <h2>Opción 2: Si ya desinstalaste la app</h2>
+      <p>Si no tienes acceso a la aplicación, reinstálala brevemente o escríbenos indicando el correo asociado a tu cuenta de Google o Apple desde la dirección de soporte publicada en la ficha de Google Play / App Store. Procesaremos el borrado completo en un máximo de 7 días hábiles.</p>
+      <h2>Qué datos se eliminan</h2>
+      <ul>
+        <li>Cuenta de autenticación (Google/Apple en Supabase Auth).</li>
+        <li>Familia, miembros, alergias, intolerancias y notas médicas asociadas.</li>
+        <li>Historial de escaneos, alertas familiares, invitaciones QR y colaboraciones activas.</li>
+      </ul>
+    </section>
 
-    <h2>Opción 2: Si ya desinstalaste la app</h2>
-    <p>Si no tienes acceso a la aplicación en este momento, reinstala brevemente la app o escríbenos indicando el correo electrónico asociado a tu cuenta de Google o Apple desde la dirección de soporte publicada en la ficha de Google Play / App Store. Procesaremos el borrado completo en un máximo de 7 días hábiles.</p>
+    <section data-lang="ca" data-title="Eliminació del compte · Allergens">
+      <span class="badge">Allergens · Sol·licitud d'esborrat</span>
+      <h1>Eliminació del compte i de les dades</h1>
+      <p>A <strong>Allergens</strong> pots esborrar completament el teu compte, família, perfils d'al·lèrgens, historial d'escanejos i enllaços compartits.</p>
+      <h2>Opció 1: Eliminació immediata des de l'app</h2>
+      <ol>
+        <li>Obre <strong>Allergens</strong> al teu telèfon i inicia sessió si no hi ets.</li>
+        <li>Entra a la pestanya <strong>Ajustos</strong>.</li>
+        <li>A la targeta <strong>El teu compte</strong>, prem <strong>Elimina el compte i les dades</strong> i confirma-ho.</li>
+      </ol>
+      <h2>Opció 2: Si ja has desinstal·lat l'app</h2>
+      <p>Si no tens accés a l'aplicació, torna-la a instal·lar breument o escriu-nos indicant el correu associat al teu compte de Google o Apple al correu de suport de Google Play / App Store. Completarem l'eliminació en un màxim de 7 dies hàbils.</p>
+      <h2>Quines dades s'eliminen</h2>
+      <ul>
+        <li>Compte d'autenticació (Google/Apple a Supabase Auth).</li>
+        <li>Família, membres, al·lèrgies, intoleràncies i notes mèdiques.</li>
+        <li>Historial d'escanejos, alertes familiars, invitacions QR i col·laboracions actives.</li>
+      </ul>
+    </section>
 
-    <h2>Qué datos se eliminan</h2>
-    <ul>
-      <li>Cuenta de autenticación (Google/Apple en Supabase Auth).</li>
-      <li>Familia, miembros, alergias, intolerancias y notas médicas asociadas.</li>
-      <li>Historial de escaneos, alertas familiares, invitaciones QR y colaboraciones activas.</li>
-    </ul>
+    <section data-lang="fr" data-title="Suppression du compte · Allergens">
+      <span class="badge">Allergens · Demande de suppression</span>
+      <h1>Suppression du compte et des données</h1>
+      <p>Dans <strong>Allergens</strong>, vous pouvez supprimer définitivement votre compte, votre foyer, vos profils d'allergènes, votre historique et vos liens partagés.</p>
+      <h2>Option 1 : Suppression immédiate dans l'application</h2>
+      <ol>
+        <li>Ouvrez <strong>Allergens</strong> sur votre téléphone et connectez-vous si nécessaire.</li>
+        <li>Ouvrez l'onglet <strong>Réglages</strong>.</li>
+        <li>Dans la carte <strong>Votre compte</strong>, appuyez sur <strong>Supprimer mon compte et mes données</strong> et confirmez.</li>
+      </ol>
+      <h2>Option 2 : Si vous avez déjà désinstallé l'application</h2>
+      <p>Réinstallez brièvement l'application ou écrivez-nous avec l'adresse e-mail de votre compte Google ou Apple via le contact d'assistance figurant sur Google Play / App Store. Suppression complète sous 7 jours ouvrés.</p>
+      <h2>Données supprimées</h2>
+      <ul>
+        <li>Compte d'authentification (Google/Apple dans Supabase Auth).</li>
+        <li>Foyer, membres, allergies, intolérances et notes d'urgence.</li>
+        <li>Historique de scans, alertes familiales, invitations QR et partages actifs.</li>
+      </ul>
+    </section>
+
+    <section data-lang="de" data-title="Konto löschen · Allergens">
+      <span class="badge">Allergens · Löschanfrage</span>
+      <h1>Konto- und Datenlöschung</h1>
+      <p>In <strong>Allergens</strong> kannst du dein Konto, deinen Haushalt, Allergieprofile, deinen Scan-Verlauf und geteilte Einladungen vollständig löschen.</p>
+      <h2>Option 1: Sofortige Löschung in der App</h2>
+      <ol>
+        <li>Öffne <strong>Allergens</strong> auf deinem Smartphone und melde dich bei Bedarf an.</li>
+        <li>Öffne den Tab <strong>Optionen</strong>.</li>
+        <li>Tippe im Bereich <strong>Dein Konto</strong> auf <strong>Konto und Daten löschen</strong> und bestätige den Vorgang.</li>
+      </ol>
+      <h2>Option 2: Falls du die App bereits deinstalliert hast</h2>
+      <p>Installiere die App kurz neu oder schreibe uns mit deiner Google-/Apple-E-Mail-Adresse an die im Google Play Store bzw. App Store angegebene Support-Adresse. Wir löschen alle Daten innerhalb von 7 Werktagen.</p>
+      <h2>Welche Daten werden gelöscht?</h2>
+      <ul>
+        <li>Authentifizierungskonto (Google/Apple in Supabase Auth).</li>
+        <li>Familie, Mitglieder, Allergien, Unverträglichkeiten und medizinische Hinweise.</li>
+        <li>Scan-Verlauf, Familienwarnungen, QR-Einladungen und aktive Freigaben.</li>
+      </ul>
+    </section>
+
+    <section data-lang="it" data-title="Eliminazione account · Allergens">
+      <span class="badge">Allergens · Richiesta di eliminazione</span>
+      <h1>Eliminazione di account e dati</h1>
+      <p>In <strong>Allergens</strong> puoi eliminare definitivamente il tuo account, la famiglia, i profili di allergeni, la cronologia e i link condivisi.</p>
+      <h2>Opzione 1: Eliminazione immediata dall'app</h2>
+      <ol>
+        <li>Apri <strong>Allergens</strong> sul tuo telefono e accedi se necessario.</li>
+        <li>Vai nella scheda <strong>Impostazioni</strong>.</li>
+        <li>Nella scheda <strong>Il tuo account</strong>, tocca <strong>Elimina account e dati</strong> e conferma.</li>
+      </ol>
+      <h2>Opzione 2: Se hai già disinstallato l'app</h2>
+      <p>Reinstalla brevemente l'app oppure scrivici dall'indirizzo e-mail del tuo account Google o Apple usando il contatto di supporto indicato su Google Play / App Store. Rimozione completata entro 7 giorni lavorativi.</p>
+      <h2>Dati eliminati</h2>
+      <ul>
+        <li>Account di autenticazione (Google/Apple in Supabase Auth).</li>
+        <li>Famiglia, membri, allergie, intolleranze e note mediche.</li>
+        <li>Cronologia scansioni, avvisi familiari, inviti QR e collaborazioni attive.</li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
